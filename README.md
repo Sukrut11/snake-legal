@@ -7,4 +7,4 @@ Public static pages for the Snake Android game.
 
 GitHub Pages publishes this repository from `main`.
 
-**Draft status:** Replace `[Date]` and `[Support Email]`, confirm the developer/privacy contact details, and complete the Privacy Policy security, retention, and deletion disclosures before using these pages for a Play Console submission.
+**Review note:** Before using these pages for Play Console, verify that their disclosures match the app and its SDKs and that all required policy details are complete.
