@@ -27,3 +27,5 @@ h2 { margin: 18px 0 4px; font-size: 10px; line-height: 1.7; }
 h3 { margin: 18px 0 4px; font-size: 10px; line-height: 1.7; }
 strong { font-weight: inherit; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+.email { text-decoration-line: underline; text-decoration-style: dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; }
